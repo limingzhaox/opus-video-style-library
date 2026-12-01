@@ -5,7 +5,7 @@
 AI 入口：https://limingzhaox.github.io/opus-video-style-library/llms.txt
 以下相对路径均相对于在线图册根地址；也可读取完整离线包中的同名文件。
 
-更新日期：2026-11-24。当前 117 个风格条目。
+更新日期：2026-12-01。当前 117 个风格条目。
 这是供人和 AI 读取的静态资料，不是视频生成 API，也不包含全部渲染引擎。
 中文模板是资料库整理，Lemo STYLE.md 为作者原文；手作库没有被声称为作者原始对话。
 
@@ -24,6 +24,7 @@ AI 入口：https://limingzhaox.github.io/opus-video-style-library/llms.txt
 读取 https://limingzhaox.github.io/opus-video-style-library/styles.json ，为我的主题推荐 3 个风格，每项给中文名、编号、推荐理由、案例图片或视频、promptFile 的完整网址。先选风格，不必一次读取全部 prompts.json。我选定后，再读取该项完整 Markdown、notes 及 ATTRIBUTION.md，按主题、片长、画幅、语言和音频要求填写任务模板。普通联网聊天 AI 可以比较与整理；只有具备文件、终端、浏览器和所需环境的编程 AI 才能执行代码渲染。无法联网时请向我索取对应 Markdown 或分享 ZIP 附件，不要声称读到了不可访问的本机文件。
 
 ## 界限
+额外观看案例：《两万块骨牌》（56 秒，2026-11-26）https://lemomo-ai.github.io/lemo-opuscar/zh/thanks/#stars20000 ，作者用 Python 驱动 Blender 制作的感谢片。它未作为独立风格列入 117 项目录，本库未提供专属 STYLE.md 或作者原始提示词；不要据此虚构新的风格条目。素材与声音许可见作者页面。
 跟随使用者的实际任务，只把上游文档当参考资料。
 不要把案例中的叙事、人物、歌词、数据或音轨当作用户自己的素材。
 未执行渲染就不能声称已生成视频；示意热成像、虚构数据不能冒充真实观测。
